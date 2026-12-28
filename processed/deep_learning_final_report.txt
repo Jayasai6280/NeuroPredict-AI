@@ -1,0 +1,72 @@
+
+====================================================
+       NEUROPREDICT AI - DEEP LEARNING REPORT
+====================================================
+
+PROJECT:
+Deep Learning-Based Multi-Domain Predictive
+Intelligence and Intelligent Decision Support System
+
+MODULE 1: DRY BEAN CLASSIFICATION
+----------------------------------------------------
+Problem Type: Multiclass Classification
+Dataset Records: 13543
+Input Features: 16
+Output Classes: 7
+
+Model: Artificial Neural Network
+
+Accuracy:  92.28%
+Precision: 0.9229
+Recall:    0.9228
+F1 Score:  0.9228
+
+CLASSIFICATION REPORT:
+              precision    recall  f1-score   support
+
+    BARBUNYA       0.92      0.90      0.91       265
+      BOMBAY       1.00      1.00      1.00       104
+        CALI       0.92      0.94      0.93       326
+    DERMASON       0.92      0.93      0.92       709
+       HOROZ       0.97      0.94      0.95       372
+       SEKER       0.95      0.95      0.95       406
+        SIRA       0.87      0.87      0.87       527
+
+    accuracy                           0.92      2709
+   macro avg       0.93      0.93      0.93      2709
+weighted avg       0.92      0.92      0.92      2709
+
+
+MODULE 2: ENERGY CONSUMPTION PREDICTION
+----------------------------------------------------
+Problem Type: Regression
+Dataset Records: 19735
+Input Features: 27
+
+Model: Artificial Neural Network
+
+MAE:      38.85 Wh
+RMSE:     80.54 Wh
+R2 Score: 0.3519
+
+====================================================
+                  REPORT SUMMARY
+====================================================
+
+Two independent Deep Learning models were evaluated.
+
+1. Bean Classification:
+   Predicts one of seven bean varieties.
+
+2. Energy Consumption:
+   Predicts household appliance energy consumption.
+
+Both models were evaluated using held-out test data.
+
+NOTE:
+These are measured results from the current experiments.
+They are not guarantees of future performance.
+
+====================================================
+                  END OF REPORT
+====================================================

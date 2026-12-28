@@ -1,0 +1,26 @@
+NEUROPREDICT AI
+EXPLAINABLE AI REPORT
+=============================================
+
+The following features were ranked using Random Forest feature importance.
+
+Most influential feature: ShapeFactor3
+Importance score: 0.09817
+
+TOP FEATURE ANALYSIS
+ShapeFactor3: importance score 0.09817
+ShapeFactor1: importance score 0.09623
+Compactness: importance score 0.09480
+Perimeter: importance score 0.08437
+MinorAxisLength: importance score 0.07925
+MajorAxisLength: importance score 0.07807
+ConvexArea: importance score 0.07348
+EquivDiameter: importance score 0.06430
+roundness: importance score 0.06295
+AspectRation: importance score 0.06007
+
+INTERPRETATION:
+ShapeFactor3 has the highest importance score in this Random Forest model.
+Features with higher importance scores contributed more to the model's predictive decisions according to this importance measure.
+
+NOTE: Feature importance shows model influence. It does not prove that a feature causes a bean variety.

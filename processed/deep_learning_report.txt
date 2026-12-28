@@ -1,0 +1,20 @@
+NEUROPREDICT AI - DEEP LEARNING REPORT
+
+              precision    recall  f1-score   support
+
+    BARBUNYA       0.93      0.89      0.91       265
+      BOMBAY       1.00      1.00      1.00       104
+        CALI       0.91      0.95      0.93       326
+    DERMASON       0.92      0.92      0.92       709
+       HOROZ       0.97      0.95      0.96       372
+       SEKER       0.93      0.96      0.95       406
+        SIRA       0.88      0.87      0.88       527
+
+    accuracy                           0.93      2709
+   macro avg       0.94      0.94      0.94      2709
+weighted avg       0.93      0.93      0.93      2709
+
+Accuracy: 92.54%
+Precision: 0.9255
+Recall: 0.9254
+F1 Score: 0.9254

@@ -1,0 +1,24 @@
+BEAN CLASSIFICATION INSIGHTS
+--------------------------------
+1. The dataset contains 13543 cleaned bean records.
+2. The dataset contains 7 bean varieties.
+3. The most frequently occurring variety is DERMASON.
+4. The least frequently occurring variety is BOMBAY.
+5. Deep Learning prediction accuracy on the test set is 92.54%.
+6. The best ML model in the comparison is Logistic Regression with 91.92% test accuracy.
+
+ENERGY CONSUMPTION INSIGHTS
+--------------------------------
+1. The energy dataset contains 19735 records.
+2. Average appliance energy consumption is 97.69 Wh.
+3. Maximum recorded consumption is 1080.00 Wh.
+4. Minimum recorded consumption is 10.00 Wh.
+5. Deep Learning model MAE is 38.85 Wh.
+6. The model with the lowest RMSE in the comparison is Random Forest.
+
+GENERAL PROJECT INSIGHTS
+--------------------------------
+1. NeuroPredict AI contains separate classification and regression prediction modules.
+2. Machine Learning and Deep Learning models were evaluated using test datasets.
+3. Model comparison helps identify suitable algorithms for each prediction task.
+4. Prediction results and evaluation reports are stored for further analysis.

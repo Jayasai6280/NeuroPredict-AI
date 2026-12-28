@@ -1,0 +1,52 @@
+
+NEUROPREDICT AI
+EXPLORATORY DATA ANALYSIS SUMMARY
+========================================
+
+1. DRY BEAN DATASET
+
+Total Records: 13543
+Total Features: 16
+Total Bean Varieties: 7
+
+Most Common Variety:
+DERMASON
+
+Least Common Variety:
+BOMBAY
+
+2. ENERGY DATASET
+
+Total Records: 19735
+Total Features: 29
+
+Average Energy Consumption:
+97.69 Wh
+
+Minimum Energy Consumption:
+10 Wh
+
+Maximum Energy Consumption:
+1080 Wh
+
+3. DATA QUALITY
+
+Bean Missing Values: 0
+Bean Duplicate Rows: 0
+
+Energy Missing Values: 0
+Energy Duplicate Rows: 0
+
+4. CLASS DISTRIBUTION
+
+Class
+DERMASON    3546
+SIRA        2636
+SEKER       2027
+HOROZ       1860
+CALI        1630
+BARBUNYA    1322
+BOMBAY       522
+
+========================================
+END OF EDA SUMMARY REPORT
