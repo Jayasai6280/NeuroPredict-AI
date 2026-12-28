@@ -1,204 +1,220 @@
-\# NeuroPredict AI
 
+# NeuroPredict AI
 
+### Deep Learning-Based Multi-Domain Predictive Intelligence & Intelligent Decision Support System
 
-\### Deep Learning-Based Multi-Domain Predictive Intelligence \& Intelligent Decision Support System
+NeuroPredict AI is an interactive predictive intelligence application that combines Data Science, Machine Learning, and Deep Learning to solve prediction problems across multiple domains.
 
+The application currently includes two independent predictive modules:
 
+- **Dry Bean Classification:** Predicts the variety of a dry bean using its physical characteristics.
+- **Energy Consumption Prediction:** Estimates appliance energy consumption using environmental and sensor-related features.
 
-\## Project Overview
+---
 
+## Project Objectives
 
+- Build an end-to-end predictive intelligence application.
+- Perform data cleaning and exploratory data analysis.
+- Develop and evaluate Machine Learning models.
+- Implement Deep Learning neural networks.
+- Compare model performance.
+- Provide interactive predictions through a Streamlit dashboard.
+- Generate visual reports and prediction insights.
 
-NeuroPredict AI is an AI-powered predictive intelligence application that integrates Data Science, Machine Learning, Deep Learning and interactive visualization.
+---
 
+## Key Features
 
+- Interactive Streamlit dashboard.
+- Dataset upload and overview.
+- Data cleaning and preprocessing.
+- Exploratory Data Analysis (EDA).
+- Data visualizations and correlation heatmaps.
+- Machine Learning model comparison.
+- Deep Learning prediction modules.
+- Bean variety classification.
+- Energy consumption regression.
+- Model performance dashboard.
+- Explainable AI feature importance insights.
+- Prediction history and analytics.
 
-The application supports two domain-specific prediction modules:
+---
 
+## Technology Stack
 
+| Category | Technologies |
+|---|---|
+| Programming | Python |
+| Data Analysis | Pandas, NumPy |
+| Visualization | Matplotlib, Seaborn |
+| Machine Learning | Scikit-learn |
+| Deep Learning | TensorFlow, Keras |
+| Web Application | Streamlit |
+| Model Storage | Joblib, Pickle |
+| Version Control | Git, GitHub |
 
-1\. Dry Bean Variety Classification
+---
 
-2\. Household Appliance Energy Consumption Prediction
+## Datasets
 
+### 1. Dry Bean Dataset
 
+- Source: UCI Machine Learning Repository
+- Task: Multiclass Classification
+- Original records: 13,611
+- Cleaned records: 13,543
+- Target variable: `Class`
+- Number of bean varieties: 7
 
-\## Features
+Dataset: https://archive.ics.uci.edu/dataset/602/dry+bean+dataset
 
+### 2. Appliances Energy Prediction Dataset
 
+- Source: UCI Machine Learning Repository
+- Task: Regression
+- Records: 19,735
+- Target variable: `Appliances`
+- Objective: Predict appliance energy consumption.
 
-\- Dataset Upload and Overview
+Dataset: https://archive.ics.uci.edu/dataset/374/appliances+energy+prediction
 
-\- Data Cleaning and Preprocessing
+---
 
-\- Exploratory Data Analysis
+## Machine Learning Results
 
-\- Machine Learning Model Evaluation
+Dry Bean classification test-set results:
 
-\- Deep Learning Predictions
-
-\- Bean Variety Classification
-
-\- Energy Consumption Prediction
-
-\- Prediction History
-
-\- Prediction Analytics
-
-\- Interactive Streamlit Dashboard
-
-
-
-\## Technologies Used
-
-
-
-\- Python
-
-\- Pandas and NumPy
-
-\- Matplotlib and Seaborn
-
-\- Scikit-learn
-
-\- TensorFlow and Keras
-
-\- Streamlit
-
-
-
-\## Datasets
-
-
-
-\*\*1. Dry Bean Dataset\*\*
-
-
-
-Source: UCI Machine Learning Repository
-
-
-
-https://archive.ics.uci.edu/dataset/602/dry+bean+dataset
-
-
-
-Task: Multiclass Classification
-
-
-
-\*\*2. Appliances Energy Prediction\*\*
-
-
-
-Source: UCI Machine Learning Repository
-
-
-
-https://archive.ics.uci.edu/dataset/374/appliances+energy+prediction
-
-
-
-Task: Regression
-
-
-
-\## Machine Learning Results
-
-
-
-| Algorithm | Accuracy |
-
+| Model | Accuracy |
 |---|---:|
-
 | Logistic Regression | 91.92% |
-
 | Decision Tree | 89.55% |
-
 | Random Forest | 91.92% |
 
+These are the recorded Machine Learning evaluation results on the held-out test set.
 
+---
 
-\## Project Execution
+## Project Screenshots
 
+### Dashboard
 
+![Dashboard](screenshots/dashboard.png)
 
-\### Step 1: Install Dependencies
+### Dataset Overview
 
+![Dataset Overview](screenshots/dataset_overview.png)
 
+### EDA Visualizations
 
-```bash
+![EDA Visualizations](screenshots/eda_visualizations.png)
 
-pip install -r requirements.txt
+### EDA Report
 
-```
+![EDA Report](screenshots/eda_report.png)
 
+### Model Performance
 
+![Model Performance](screenshots/model_performance.png)
 
-\### Step 2: Run the Application
+### Bean Prediction
 
+![Bean Prediction](screenshots/bean_prediction.png)
 
+### Energy Prediction
 
-```bash
+![Energy Prediction](screenshots/energy_prediction.png)
 
-python -m streamlit run app.py
+### Prediction History
 
-```
+![Prediction History](screenshots/prediction_history.png)
 
+### Prediction Analytics
 
+![Prediction Analytics](screenshots/prediction_analytics.png)
 
-\## Project Structure
+---
 
-
+## Project Structure
 
 ```text
-
-NeuroPredict AI/
-
+NeuroPredict-AI/
 │
-
-├── dataset/
-
-├── processed/
-
-├── models/
-
-├── graphs/
-
-├── screenshots/
-
 ├── app.py
-
 ├── main.py
-
 ├── requirements.txt
-
-└── README.md
-
+├── README.md
+│
+├── dataset/
+│   ├── Dry_Bean_Dataset.xlsx
+│   └── energydata_complete.csv
+│
+├── models/
+│   ├── bean_deep_learning_model.keras
+│   ├── bean_label_encoder.pkl
+│   ├── bean_scaler.pkl
+│   ├── best_bean_model.pkl
+│   ├── energy_deep_learning_model.keras
+│   ├── energy_feature_scaler.pkl
+│   └── energy_target_scaler.pkl
+│
+├── processed/
+├── graphs/
+└── screenshots/
 ```
 
+---
 
+## Installation and Execution
 
-\## Future Enhancements
+### Step 1: Clone the Repository
 
+```bash
+git clone https://github.com/Jayasai6280/NeuroPredict-AI.git
+```
 
+### Step 2: Open Project Folder
 
-\- Integration of additional prediction domains.
+```bash
+cd NeuroPredict-AI
+```
 
-\- Large Language Model-based explanations.
+### Step 3: Install Dependencies
 
-\- Automated model selection.
+```bash
+pip install -r requirements.txt
+```
 
-\- Cloud deployment.
+### Step 4: Run the Application
 
-\- Advanced interactive analytics.
+```bash
+python -m streamlit run app.py
+```
 
+The application will open in your web browser.
 
+---
 
-\## Project Status
+## Future Enhancements
 
+- Large Language Model-based explanations.
+- Automated model selection.
+- Cloud deployment.
+- Advanced interactive analytics.
+- Additional predictive domains.
 
+---
 
-Implemented as an interactive predictive intelligence application with separate classification and regression modules.
+## Project Status
 
+**Implemented:** An interactive predictive intelligence application with separate classification and regression modules, Machine Learning, Deep Learning, visual analytics, and prediction tracking.
+
+---
+
+## Author
+
+**Geddam Jayasai**
+
+GitHub: https://github.com/Jayasai6280
+
+Project Repository: https://github.com/Jayasai6280/NeuroPredict-AI
